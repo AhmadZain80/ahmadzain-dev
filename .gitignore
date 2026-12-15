@@ -6,3 +6,7 @@ __pycache__/
 *.pyc
 .env
 .claude/
+serve.py
+scripts/
+wall.txt
+portfolio.config.json
