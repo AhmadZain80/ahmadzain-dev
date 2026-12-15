@@ -1,0 +1,95 @@
+{
+ "files": [
+  {
+   "repo": "FastAPI-RAG-Pipeline",
+   "path": "app/retrieval/hybrid.py",
+   "sha": "0000001",
+   "lang": "c",
+   "firstLine": 1,
+   "url": "https://github.com/AhmadZain80/FastAPI-RAG-Pipeline",
+   "lines": [
+    "async def hybrid_search(",
+    "    query: str,",
+    "    doc_ids: list[int],",
+    "    top_k: int = 10",
+    ") -> list[Chunk]:",
+    "    dense = await pgvector_search(query, doc_ids, top_k)",
+    "    sparse = bm25_search(query, doc_ids, top_k)",
+    "    fused = reciprocal_rank_fusion(dense, sparse)",
+    "    return cross_encoder_rerank(query, fused)[:top_k]"
+   ]
+  },
+  {
+   "repo": "MCP_Server_Project",
+   "path": "server/mcp_handler.py",
+   "sha": "0000002",
+   "lang": "c",
+   "firstLine": 1,
+   "url": "https://github.com/AhmadZain80/MCP_Server_Project",
+   "lines": [
+    "class MCPToolServer:",
+    "    def __init__(self, tools: list[Tool]):",
+    "        self.registry = {t.name: t for t in tools}",
+    "",
+    "    async def handle_call(self, request: ToolCall):",
+    "        tool = self.registry[request.name]",
+    "        result = await tool.execute(request.params)",
+    "        return ToolResult(",
+    "            content=result,",
+    "            is_error=False",
+    "        )"
+   ]
+  },
+  {
+   "repo": "Deep_Agents_Project",
+   "path": "agents/coding_agent.py",
+   "sha": "0000003",
+   "lang": "c",
+   "firstLine": 1,
+   "url": "https://github.com/AhmadZain80/Deep_Agents_Project",
+   "lines": [
+    "graph = StateGraph(AgentState)",
+    "",
+    "graph.add_node(\"plan\", plan_step)",
+    "graph.add_node(\"execute\", execute_tool)",
+    "graph.add_node(\"verify\", verify_output)",
+    "",
+    "graph.add_edge(\"plan\", \"execute\")",
+    "graph.add_edge(\"execute\", \"verify\")",
+    "graph.add_conditional_edges(",
+    "    \"verify\",",
+    "    should_continue,",
+    "    {\"retry\": \"execute\", \"done\": END}",
+    ")"
+   ]
+  },
+  {
+   "repo": "FastAPI-RAG-Pipeline",
+   "path": "app/api/chat.py",
+   "sha": "0000004",
+   "lang": "c",
+   "firstLine": 1,
+   "url": "https://github.com/AhmadZain80/FastAPI-RAG-Pipeline",
+   "lines": [
+    "@router.post(\"/chat\")",
+    "async def chat(",
+    "    request: ChatRequest,",
+    "    user: User = Depends(get_current_user)",
+    "):",
+    "    chunks = await hybrid_search(",
+    "        request.query,",
+    "        user.document_ids",
+    "    )",
+    "    response = await llm.generate(",
+    "        query=request.query,",
+    "        context=chunks,",
+    "        citations=True",
+    "    )",
+    "    return ChatResponse(",
+    "        answer=response.text,",
+    "        citations=response.sources",
+    "    )"
+   ]
+  }
+ ]
+}

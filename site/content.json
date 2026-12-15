@@ -1,0 +1,469 @@
+{
+ "owner": "AhmadZain80",
+ "fetchedAt": "2026-12-15T00:00:00.000Z",
+ "about": {
+  "repo": "AhmadZain80",
+  "lines": [
+   "# Ahmad Zain",
+   "",
+   "AI Engineer building LLM applications end to end: citation-backed hybrid RAG, tool-using agents and MCP servers, using Python, FastAPI, LangGraph and PostgreSQL/pgvector.",
+   "",
+   "Lahore, Pakistan · BS CS (AI & ML) · 3.57/4.00 CGPA",
+   "",
+   "[Email](mailto:ahmadzain12012005@gmail.com)",
+   "[GitHub](https://github.com/AhmadZain80)",
+   "[LinkedIn](https://www.linkedin.com/in/ahmad-zain-49683837a)"
+  ]
+ },
+ "projects": [
+  {
+   "repo": "FastAPI-RAG-Pipeline",
+   "url": "https://github.com/AhmadZain80/FastAPI-RAG-Pipeline",
+   "description": "A citation-backed document Q&A API with hybrid retrieval: pgvector dense search, BM25, Reciprocal Rank Fusion, and cross-encoder reranking.",
+   "tag": "RAG · Python",
+   "stars": null,
+   "language": "Python",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": "https://github.com/AhmadZain80/FastAPI-RAG-Pipeline",
+   "stack": [
+    "Python",
+    "FastAPI",
+    "pgvector",
+    "BM25",
+    "RRF"
+   ],
+   "images": [],
+   "lines": [
+    "# FastAPI-RAG-Pipeline",
+    "",
+    "",
+    "### A citation-backed document Q&A API with hybrid retrieval: pgvector dense search, BM25, Reciprocal Rank Fusion, and cross-encoder reranking.",
+    "",
+    "Advanced Hybrid RAG Pipeline with 4 endpoint groups (authentication,",
+    "upload, retrieval, chat). Every answer traces to its source document,",
+    "page and chunk. 3-stage retrieval pipeline puts the most relevant chunks",
+    "in front of the LLM. Per-user data isolation with evaluated retrieval",
+    "relevance, citation faithfulness and access isolation.",
+    "",
+    "Built with Python · FastAPI · pgvector · BM25 · RRF",
+    "",
+    "[Visit](https://github.com/AhmadZain80/FastAPI-RAG-Pipeline)"
+   ]
+  },
+  {
+   "repo": "MCP_Server_Project",
+   "url": "https://github.com/AhmadZain80/MCP_Server_Project",
+   "description": "An MCP architecture where one LLM agent coordinates multiple custom tool servers, using OpenRouter for model access and tool calling.",
+   "tag": "MCP · Python",
+   "stars": null,
+   "language": "Python",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": "https://github.com/AhmadZain80/MCP_Server_Project",
+   "stack": [
+    "Python",
+    "MCP",
+    "OpenRouter",
+    "FastAPI"
+   ],
+   "images": [],
+   "lines": [
+    "# MCP Server Project",
+    "",
+    "",
+    "### An MCP architecture where one LLM agent coordinates multiple custom tool servers, using OpenRouter for model access and tool calling.",
+    "",
+    "MCP-Based Multi-Server AI Agent built with Python, MCP protocol,",
+    "OpenRouter and FastAPI. One LLM agent orchestrates multiple custom tool",
+    "servers through the Model Context Protocol.",
+    "",
+    "Built with Python · MCP · OpenRouter · FastAPI",
+    "",
+    "[Visit](https://github.com/AhmadZain80/MCP_Server_Project)"
+   ]
+  },
+  {
+   "repo": "Deep_Agents_Project",
+   "url": "https://github.com/AhmadZain80/Deep_Agents_Project",
+   "description": "A LangGraph agent that checks every result against tool output before reporting, reducing unsupported claims and keeping each step traceable.",
+   "tag": "Agents · LangGraph",
+   "stars": null,
+   "language": "Python",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": "https://github.com/AhmadZain80/Deep_Agents_Project",
+   "stack": [
+    "Python",
+    "LangGraph",
+    "MCP",
+    "Docker"
+   ],
+   "images": [],
+   "lines": [
+    "# Deep Agents Project",
+    "",
+    "",
+    "### A LangGraph agent that checks every result against tool output before reporting, reducing unsupported claims and keeping each step traceable.",
+    "",
+    "AI Coding Agent built with LangGraph and MCP. Automated repository,",
+    "issue and pull-request operations through a Dockerized GitHub MCP",
+    "server. Every result is verified against tool output before reporting.",
+    "",
+    "Built with Python · LangGraph · MCP · Docker",
+    "",
+    "[Visit](https://github.com/AhmadZain80/Deep_Agents_Project)"
+   ]
+  },
+  {
+   "repo": "multi-agent-system",
+   "url": "",
+   "description": "Adaptive Multi-Agent Engineering System: a LangGraph orchestrator routing work to 7 specialist agents and escalating to stronger models for high-risk tasks.",
+   "tag": "In Progress · LangGraph",
+   "stars": null,
+   "language": "Python",
+   "pushed": null,
+   "forks": null,
+   "watchers": null,
+   "issues": null,
+   "license": null,
+   "created": null,
+   "branch": "main",
+   "commits": null,
+   "files": null,
+   "counts": {},
+   "github": "",
+   "stack": [
+    "LangGraph",
+    "PostgreSQL",
+    "Python"
+   ],
+   "images": [],
+   "lines": [
+    "# Multi-Agent System",
+    "",
+    "",
+    "### Adaptive Multi-Agent Engineering System: a LangGraph orchestrator routing work to 7 specialist agents and escalating to stronger models for high-risk tasks.",
+    "",
+    "Designing a LangGraph orchestrator that routes work to 7 specialist",
+    "agents (planning, backend, frontend, database, security, QA,",
+    "documentation) and escalates to stronger models only for high-risk",
+    "tasks to control cost.",
+    "",
+    "Built with LangGraph · PostgreSQL · Python",
+    "",
+    "⚡ In Progress"
+   ]
+  }
+ ],
+ "palettes": [
+  {
+   "name": "Blackmoney",
+   "description": "Warm paper on near-black",
+   "light": false,
+   "bg": "#0b0b0a",
+   "fg": "#ebe6db",
+   "accent": "#e7c58a",
+   "kinds": {
+    "keyword": "#7fd1a0",
+    "string": "#e6c37a",
+    "number": "#f0885b",
+    "function": "#8fd0ee",
+    "type": "#c9a0e8",
+    "comment": "#7a766a",
+    "text": "#ebe6db",
+    "ident": "#cbe0c9",
+    "member": "#8fd0ee",
+    "punct": "#86837d"
+   },
+   "cursorline": "#11110f",
+   "ansi": [
+    "#0b0b0a", "#7fd1a0", "#e6c37a", "#f0885b",
+    "#8fd0ee", "#c9a0e8", "#e7c58a", "#ebe6db",
+    "#7a766a", "#7fd1a0", "#e6c37a", "#f0885b",
+    "#8fd0ee", "#c9a0e8", "#e7c58a", "#ebe6db"
+   ],
+   "color1": "#7fd1a0"
+  },
+  {
+   "name": "Paper",
+   "description": "Light, ink on cream",
+   "light": true,
+   "bg": "#f6f2e9",
+   "fg": "#1d1c1a",
+   "accent": "#b4532a",
+   "kinds": {
+    "keyword": "#2f6f4f",
+    "string": "#8a5a1a",
+    "number": "#b4532a",
+    "function": "#2c5d8a",
+    "type": "#5a4a8a",
+    "comment": "#8c887c",
+    "text": "#1d1c1a",
+    "ident": "#22352a",
+    "member": "#2c5d8a",
+    "punct": "#7f7c77"
+   },
+   "cursorline": "#ece8e0",
+   "ansi": [
+    "#f6f2e9", "#2f6f4f", "#8a5a1a", "#b4532a",
+    "#2c5d8a", "#5a4a8a", "#b4532a", "#1d1c1a",
+    "#8c887c", "#2f6f4f", "#8a5a1a", "#b4532a",
+    "#2c5d8a", "#5a4a8a", "#b4532a", "#1d1c1a"
+   ],
+   "color1": "#2f6f4f"
+  },
+  {
+   "name": "Sora",
+   "description": "Cool steel and teal",
+   "light": false,
+   "bg": "#0b1015",
+   "fg": "#d9e4ee",
+   "accent": "#4cc9f0",
+   "kinds": {
+    "keyword": "#4cc9f0",
+    "string": "#a9d6e5",
+    "number": "#ffa94d",
+    "function": "#9fb4ff",
+    "type": "#6ee7b7",
+    "comment": "#56687a",
+    "text": "#d9e4ee",
+    "ident": "#afdcef",
+    "member": "#9fb4ff",
+    "punct": "#7c858c"
+   },
+   "cursorline": "#111820",
+   "ansi": [
+    "#0b1015", "#4cc9f0", "#a9d6e5", "#ffa94d",
+    "#9fb4ff", "#6ee7b7", "#4cc9f0", "#d9e4ee",
+    "#56687a", "#4cc9f0", "#a9d6e5", "#ffa94d",
+    "#9fb4ff", "#6ee7b7", "#4cc9f0", "#d9e4ee"
+   ],
+   "color1": "#4cc9f0"
+  },
+  {
+   "name": "Circuit",
+   "description": "Board green, phosphor on black",
+   "light": false,
+   "bg": "#07110c",
+   "fg": "#d3f0dd",
+   "accent": "#3ddc84",
+   "kinds": {
+    "keyword": "#3ddc84",
+    "string": "#ffd166",
+    "number": "#ff8f70",
+    "function": "#59c3f0",
+    "type": "#c792ea",
+    "comment": "#4d6b5a",
+    "text": "#d3f0dd",
+    "ident": "#a6eac2",
+    "member": "#59c3f0",
+    "punct": "#778c7f"
+   },
+   "cursorline": "#0b1a12",
+   "ansi": [
+    "#07110c", "#3ddc84", "#ffd166", "#ff8f70",
+    "#59c3f0", "#c792ea", "#3ddc84", "#d3f0dd",
+    "#4d6b5a", "#3ddc84", "#ffd166", "#ff8f70",
+    "#59c3f0", "#c792ea", "#3ddc84", "#d3f0dd"
+   ],
+   "color1": "#3ddc84"
+  },
+  {
+   "name": "Amber",
+   "description": "Warm amber on ink",
+   "light": false,
+   "bg": "#0e0c08",
+   "fg": "#f1e6cc",
+   "accent": "#f7931a",
+   "kinds": {
+    "keyword": "#f7931a",
+    "string": "#e8d9a0",
+    "number": "#ff7a59",
+    "function": "#ffcf6b",
+    "type": "#9ad1d4",
+    "comment": "#7a6a4a",
+    "text": "#f1e6cc",
+    "ident": "#f3cd97",
+    "member": "#ffcf6b",
+    "punct": "#8b8474"
+   },
+   "cursorline": "#15120c",
+   "ansi": [
+    "#0e0c08", "#f7931a", "#e8d9a0", "#ff7a59",
+    "#ffcf6b", "#9ad1d4", "#f7931a", "#f1e6cc",
+    "#7a6a4a", "#f7931a", "#e8d9a0", "#ff7a59",
+    "#ffcf6b", "#9ad1d4", "#f7931a", "#f1e6cc"
+   ],
+   "color1": "#f7931a"
+  },
+  {
+   "name": "Indigo",
+   "description": "Violet on deep indigo",
+   "light": false,
+   "bg": "#0d0b14",
+   "fg": "#e2dcf2",
+   "accent": "#a97bff",
+   "kinds": {
+    "keyword": "#a97bff",
+    "string": "#c7b8f0",
+    "number": "#ff9ecb",
+    "function": "#8fb2ff",
+    "type": "#7ad9d0",
+    "comment": "#665f80",
+    "text": "#e2dcf2",
+    "ident": "#d1bff6",
+    "member": "#8fb2ff",
+    "punct": "#827e8e"
+   },
+   "cursorline": "#14111e",
+   "ansi": [
+    "#0d0b14", "#a97bff", "#c7b8f0", "#ff9ecb",
+    "#8fb2ff", "#7ad9d0", "#a97bff", "#e2dcf2",
+    "#665f80", "#a97bff", "#c7b8f0", "#ff9ecb",
+    "#8fb2ff", "#7ad9d0", "#a97bff", "#e2dcf2"
+   ],
+   "color1": "#a97bff"
+  },
+  {
+   "name": "Crimson",
+   "description": "Warm terracotta and charcoal",
+   "light": false,
+   "bg": "#140a0a",
+   "fg": "#f4e3d0",
+   "accent": "#ff8f1f",
+   "kinds": {
+    "keyword": "#ff8f1f",
+    "string": "#e8c39e",
+    "number": "#ffd27a",
+    "function": "#7fd1c8",
+    "type": "#e08a96",
+    "comment": "#7a5a52",
+    "text": "#f4e3d0",
+    "ident": "#f7ca9b",
+    "member": "#7fd1c8",
+    "punct": "#8f8177"
+   },
+   "cursorline": "#1e0f0f",
+   "ansi": [
+    "#140a0a", "#ff8f1f", "#e8c39e", "#ffd27a",
+    "#7fd1c8", "#e08a96", "#ff8f1f", "#f4e3d0",
+    "#7a5a52", "#ff8f1f", "#e8c39e", "#ffd27a",
+    "#7fd1c8", "#e08a96", "#ff8f1f", "#f4e3d0"
+   ],
+   "color1": "#ff8f1f"
+  },
+  {
+   "name": "Slate",
+   "description": "Neutral graphite",
+   "light": false,
+   "bg": "#111214",
+   "fg": "#d6d8dc",
+   "accent": "#9aa5b1",
+   "kinds": {
+    "keyword": "#9ab0c4",
+    "string": "#b9c4b0",
+    "number": "#d3a37a",
+    "function": "#c4b8d6",
+    "type": "#a3c4c0",
+    "comment": "#666b73",
+    "text": "#d6d8dc",
+    "ident": "#c4ccd5",
+    "member": "#c4b8d6",
+    "punct": "#7d7f82"
+   },
+   "cursorline": "#1a1b1e",
+   "ansi": [
+    "#111214", "#9ab0c4", "#b9c4b0", "#d3a37a",
+    "#c4b8d6", "#a3c4c0", "#9aa5b1", "#d6d8dc",
+    "#666b73", "#9ab0c4", "#b9c4b0", "#d3a37a",
+    "#c4b8d6", "#a3c4c0", "#9aa5b1", "#d6d8dc"
+   ],
+   "color1": "#9ab0c4"
+  }
+ ],
+ "themeStats": {},
+ "themeThumbs": {
+  "blackmoney": "assets/themes/blackmoney.svg",
+  "paper": "assets/themes/paper.svg",
+  "sora": "assets/themes/sora.svg",
+  "circuit": "assets/themes/circuit.svg",
+  "amber": "assets/themes/amber.svg",
+  "indigo": "assets/themes/indigo.svg",
+  "crimson": "assets/themes/crimson.svg",
+  "slate": "assets/themes/slate.svg"
+ },
+ "work": [
+  {
+   "when": "07/2026 – 08/2026",
+   "title": "AI / Software Engineering Intern",
+   "org": "Nextbridge",
+   "where": "Pakistan",
+   "desc": "Contributed to a professional engineering team over a 6-week internship, working through Git/GitHub workflows, debugging and collaborative development."
+  },
+  {
+   "when": "04/2026 – 05/2026",
+   "title": "Data Science & Analysis Intern",
+   "org": "Apexcify Technologies",
+   "where": "Virtual",
+   "desc": "Completed all assigned data science and analysis tasks during a 1-month internship."
+  },
+  {
+   "when": "2023 – present",
+   "title": "BS Computer Science (AI & ML)",
+   "org": "UMT Lahore",
+   "where": "Lahore, Pakistan",
+   "desc": "University of Management and Technology. CGPA: 3.57/4.00. Expected graduation 2027."
+  }
+ ],
+ "talks": [],
+ "certs": [
+  {"name": "AI Fluency", "org": "Anthropic", "file": "/online-certificates/ai-fluency-anthropic.png"},
+  {"name": "AI & ML Foundations", "org": "Udemy", "file": "/online-certificates/ai-ml-foundations-udemy/ai-ml-foundations.pdf"},
+  {"name": "ML Algorithms", "org": "Udemy", "file": "/online-certificates/ml-algorithms-udemy/ml-algorithm.jpg"},
+  {"name": "Chatbot Development", "org": "Udemy", "file": "/online-certificates/chatbot-development-udemy/chatbot-development.jpg"},
+  {"name": "Data Science Essentials with Python", "org": "Cisco", "file": "/online-certificates/data-science-cisco/data-science-essentials-python.pdf"},
+  {"name": "Python for Data Science", "org": "Udemy", "file": "/online-certificates/python-data-science-udemy/python-data-science.pdf"}
+ ],
+ "links": [
+  {
+   "label": "Email",
+   "url": "mailto:ahmadzain12012005@gmail.com"
+  },
+  {
+   "label": "GitHub",
+   "url": "https://github.com/AhmadZain80"
+  },
+  {
+   "label": "LinkedIn",
+   "url": "https://www.linkedin.com/in/ahmad-zain-49683837a"
+  }
+ ],
+ "more": [
+  "multi-agent-system"
+ ]
+}

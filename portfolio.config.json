@@ -1,0 +1,126 @@
+{
+  "identity": {
+    "name": "Ahmad Zain",
+    "barTitle": "AHMAD ZAIN",
+    "terminalUser": "ahmad",
+    "domain": "ahmadzain.dev",
+    "tagline": "generative AI, agentic AI, AI engineering.",
+    "github": "AhmadZain80",
+    "storagePrefix": "portfolio"
+  },
+  "about": {
+    "bio": "AI Engineer building LLM applications end to end: citation-backed hybrid RAG, tool-using agents and MCP servers, using Python, FastAPI, LangGraph and PostgreSQL/pgvector.",
+    "extra": "Lahore, Pakistan · BS CS (AI & ML) · 3.57/4.00 CGPA"
+  },
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:ahmadzain12012005@gmail.com"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/AhmadZain80"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ahmad-zain-49683837a"
+    }
+  ],
+  "work": [
+    {
+      "when": "07/2026 – 08/2026",
+      "title": "AI / Software Engineering Intern",
+      "org": "Nextbridge",
+      "where": "Pakistan",
+      "desc": "Contributed to a professional engineering team over a 6-week internship, working through Git/GitHub workflows, debugging and collaborative development."
+    },
+    {
+      "when": "04/2026 – 05/2026",
+      "title": "Data Science & Analysis Intern",
+      "org": "Apexcify Technologies",
+      "where": "Virtual",
+      "desc": "Completed all assigned data science and analysis tasks during a 1-month internship."
+    },
+    {
+      "when": "2023 – present",
+      "title": "BS Computer Science (AI & ML)",
+      "org": "UMT Lahore",
+      "where": "Lahore, Pakistan",
+      "desc": "University of Management and Technology. CGPA: 3.57/4.00. Expected graduation 2027."
+    }
+  ],
+  "projects": [
+    {
+      "name": "FastAPI-RAG-Pipeline",
+      "tag": "RAG · Python",
+      "desc": "A citation-backed document Q&A API with hybrid retrieval: pgvector dense search, BM25, Reciprocal Rank Fusion, and cross-encoder reranking.",
+      "long": "Advanced Hybrid RAG Pipeline with 4 endpoint groups (authentication, upload, retrieval, chat). Every answer traces to its source document, page and chunk. 3-stage retrieval pipeline puts the most relevant chunks in front of the LLM. Per-user data isolation with evaluated retrieval relevance, citation faithfulness and access isolation.",
+      "githubRepo": "AhmadZain80/FastAPI-RAG-Pipeline",
+      "shots": [],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "pgvector",
+        "BM25",
+        "RRF"
+      ],
+      "url": "https://github.com/AhmadZain80/FastAPI-RAG-Pipeline"
+    },
+    {
+      "name": "MCP Server Project",
+      "tag": "MCP · Python",
+      "desc": "An MCP architecture where one LLM agent coordinates multiple custom tool servers, using OpenRouter for model access and tool calling.",
+      "long": "MCP-Based Multi-Server AI Agent built with Python, MCP protocol, OpenRouter and FastAPI. One LLM agent orchestrates multiple custom tool servers through the Model Context Protocol.",
+      "githubRepo": "AhmadZain80/MCP_Server_Project",
+      "shots": [],
+      "stack": [
+        "Python",
+        "MCP",
+        "OpenRouter",
+        "FastAPI"
+      ],
+      "url": "https://github.com/AhmadZain80/MCP_Server_Project"
+    },
+    {
+      "name": "Deep Agents Project",
+      "tag": "Agents · LangGraph",
+      "desc": "A LangGraph agent that checks every result against tool output before reporting, reducing unsupported claims and keeping each step traceable.",
+      "long": "AI Coding Agent built with LangGraph and MCP. Automated repository, issue and pull-request operations through a Dockerized GitHub MCP server. Every result is verified against tool output before reporting.",
+      "githubRepo": "AhmadZain80/Deep_Agents_Project",
+      "shots": [],
+      "stack": [
+        "Python",
+        "LangGraph",
+        "MCP",
+        "Docker"
+      ],
+      "url": "https://github.com/AhmadZain80/Deep_Agents_Project"
+    },
+    {
+      "name": "Multi-Agent System",
+      "tag": "In Progress · LangGraph",
+      "desc": "Adaptive Multi-Agent Engineering System: a LangGraph orchestrator routing work to 7 specialist agents and escalating to stronger models for high-risk tasks.",
+      "long": "Designing a LangGraph orchestrator that routes work to 7 specialist agents (planning, backend, frontend, database, security, QA, documentation) and escalates to stronger models only for high-risk tasks to control cost.",
+      "githubRepo": "",
+      "more": true,
+      "shots": [],
+      "stack": [
+        "LangGraph",
+        "PostgreSQL",
+        "Python"
+      ]
+    }
+  ],
+  "talks": [],
+  "wallRepos": [],
+  "siteStack": [
+    {
+      "name": "Vanilla JS",
+      "via": "zero-build frontend"
+    },
+    {
+      "name": "Canvas 2D",
+      "via": "intro + contribution ink"
+    }
+  ]
+}

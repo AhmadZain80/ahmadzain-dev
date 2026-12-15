@@ -1,0 +1,92 @@
+{
+ "from": "2026-01-01",
+ "to": "2026-12-14",
+ "fetchedAt": "2026-12-15T00:00:00.000Z",
+ "scope": "Monthly commits",
+ "months": [
+  {
+   "month": "2026-01",
+   "top": [
+    {"repo": "FastAPI-RAG-Pipeline", "owner": "AhmadZain80", "commits": 18},
+    {"repo": "Deep_Agents_Project", "owner": "AhmadZain80", "commits": 7}
+   ]
+  },
+  {
+   "month": "2026-02",
+   "top": [
+    {"repo": "FastAPI-RAG-Pipeline", "owner": "AhmadZain80", "commits": 22},
+    {"repo": "MCP_Server_Project", "owner": "AhmadZain80", "commits": 9}
+   ]
+  },
+  {
+   "month": "2026-03",
+   "top": [
+    {"repo": "MCP_Server_Project", "owner": "AhmadZain80", "commits": 25},
+    {"repo": "FastAPI-RAG-Pipeline", "owner": "AhmadZain80", "commits": 12}
+   ]
+  },
+  {
+   "month": "2026-04",
+   "top": [
+    {"repo": "Deep_Agents_Project", "owner": "AhmadZain80", "commits": 30},
+    {"repo": "MCP_Server_Project", "owner": "AhmadZain80", "commits": 14}
+   ]
+  },
+  {
+   "month": "2026-05",
+   "top": [
+    {"repo": "FastAPI-RAG-Pipeline", "owner": "AhmadZain80", "commits": 20},
+    {"repo": "Deep_Agents_Project", "owner": "AhmadZain80", "commits": 11}
+   ]
+  },
+  {
+   "month": "2026-06",
+   "top": [
+    {"repo": "MCP_Server_Project", "owner": "AhmadZain80", "commits": 16},
+    {"repo": "FastAPI-RAG-Pipeline", "owner": "AhmadZain80", "commits": 10}
+   ]
+  },
+  {
+   "month": "2026-07",
+   "top": [
+    {"repo": "Deep_Agents_Project", "owner": "AhmadZain80", "commits": 28},
+    {"repo": "FastAPI-RAG-Pipeline", "owner": "AhmadZain80", "commits": 15}
+   ]
+  },
+  {
+   "month": "2026-08",
+   "top": [
+    {"repo": "FastAPI-RAG-Pipeline", "owner": "AhmadZain80", "commits": 24},
+    {"repo": "MCP_Server_Project", "owner": "AhmadZain80", "commits": 12}
+   ]
+  },
+  {
+   "month": "2026-09",
+   "top": [
+    {"repo": "MCP_Server_Project", "owner": "AhmadZain80", "commits": 22},
+    {"repo": "Deep_Agents_Project", "owner": "AhmadZain80", "commits": 18}
+   ]
+  },
+  {
+   "month": "2026-10",
+   "top": [
+    {"repo": "Deep_Agents_Project", "owner": "AhmadZain80", "commits": 20},
+    {"repo": "multi-agent-system", "owner": "AhmadZain80", "commits": 14}
+   ]
+  },
+  {
+   "month": "2026-11",
+   "top": [
+    {"repo": "multi-agent-system", "owner": "AhmadZain80", "commits": 32},
+    {"repo": "FastAPI-RAG-Pipeline", "owner": "AhmadZain80", "commits": 16}
+   ]
+  },
+  {
+   "month": "2026-12",
+   "top": [
+    {"repo": "multi-agent-system", "owner": "AhmadZain80", "commits": 15},
+    {"repo": "portfolio", "owner": "AhmadZain80", "commits": 8}
+   ]
+  }
+ ]
+}
