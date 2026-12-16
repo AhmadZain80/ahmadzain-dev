@@ -338,4 +338,18 @@ body {
     top: calc(5 * var(--cell-h));
     right: 8px;
   }
+
+  .intro {
+    left: 12px;
+    right: 12px;
+    white-space: normal;
+    font-size: 11px;
+  }
+
+  .note {
+    left: 12px;
+    right: 12px;
+    white-space: normal;
+    font-size: 11px;
+  }
 }
